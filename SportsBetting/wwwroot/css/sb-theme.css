@@ -1,0 +1,9 @@
+.sb-panel {
+    background: #0b1220;
+    color: #e8eefc;
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+.sb-panel h5 {
+    color: #ffffff;
+}

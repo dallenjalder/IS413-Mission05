@@ -1,0 +1,91 @@
+@{
+    // Sets the browser tab title
+    ViewData["Title"] = "Tutoring Calculator";
+}
+
+<!-- Main container for the tutoring calculator -->
+<section class="hero-card">
+
+    <!-- Context badges -->
+    <div class="hero-top">
+        <span class="badge-soft">calculator</span>
+        <span class="badge-soft">$40 / hour</span>
+        <span class="badge-soft">jQuery</span>
+    </div>
+
+    <!-- Page heading -->
+    <h1 class="hero-title">Tutoring Cost Calculator</h1>
+
+    <!-- Instructions for the user -->
+    <p class="hero-text">
+        Enter the number of hours you would like tutoring.
+        The calculator will validate your input and compute the total cost.
+    </p>
+
+    <!-- Calculator card -->
+    <div class="row justify-content-center mt-4">
+        <div class="col-lg-7">
+            <div class="card card-dark">
+                <div class="card-body">
+
+                    <!-- Hours input -->
+                    <div class="mb-3">
+                        <label for="hours" class="form-label">Hours Needed</label>
+                        <input id="hours"
+                               type="number"
+                               class="form-control"
+                               placeholder="Example: 2"
+                               min="0" />
+                        <div id="hoursError"
+                             class="form-text text-danger d-none">
+                            Please enter a positive number of hours.
+                        </div>
+                    </div>
+
+                    <!-- Hourly rate (non-editable) -->
+                    <div class="mb-3">
+                        <label for="rate" class="form-label">Hourly Rate</label>
+                        <input id="rate"
+                               type="text"
+                               class="form-control"
+                               value="$40.00"
+                               readonly />
+                    </div>
+
+                    <!-- Output field -->
+                    <div class="mb-3">
+                        <label for="total" class="form-label">Total Cost</label>
+                        <input id="total"
+                               type="text"
+                               class="form-control"
+                               placeholder="$0.00"
+                               readonly />
+                    </div>
+
+                    <!-- Action buttons -->
+                    <div class="d-flex gap-2">
+                        <button id="calculateBtn"
+                                class="btn btn-accent"
+                                type="button">
+                            Calculate
+                        </button>
+
+                        <a class="btn btn-outline-light"
+                           asp-controller="Home"
+                           asp-action="Index">
+                            Back to Home
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- Page-specific JavaScript -->
+@section Scripts {
+<!-- Uses jQuery selectors in an external JavaScript file -->
+<script src="~/js/tutor.js"></script>
+}

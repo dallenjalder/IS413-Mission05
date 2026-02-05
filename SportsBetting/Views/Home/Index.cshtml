@@ -1,0 +1,86 @@
+﻿@{
+    // Sets the browser tab title using the shared layout
+    ViewData["Title"] = "Home";
+}
+
+<!-- 
+    Main content container for the home page.
+    Uses a shared layout to keep styling consistent across pages.
+-->
+<section class="hero-card">
+
+    <!-- Small tags at the top for visual context -->
+    <div class="hero-top">
+        <span class="badge-soft">sports analytics</span>
+        <span class="badge-soft">model building</span>
+        <span class="badge-soft">data-driven</span>
+    </div>
+
+    <!-- Primary page heading -->
+    <h1 class="hero-title">Sports Betting Analytics & Model Building</h1>
+
+    <!-- Intro paragraph explaining the hobby -->
+    <p class="hero-text">
+        I focus on sports betting through analytics and probability instead of intuition.
+        By analyzing historical data and betting markets, I work to identify value opportunities
+        that provide a long-term edge.
+    </p>
+
+    <!-- Additional explanation of approach -->
+    <p class="hero-text">
+        This process includes building predictive models, tracking line movement,
+        calculating expected value, and refining strategies over time.
+        Consistency and disciplined bankroll management are key.
+    </p>
+
+    <!-- Closing paragraph describing tutoring value -->
+    <p class="hero-text">
+        Whether you are new to sports betting or want to improve your existing approach,
+        I offer tutoring focused on fundamentals, model interpretation, and practical application.
+    </p>
+
+    <!-- Image section -->
+    <div class="row g-4 mt-4">
+
+        <!-- Image 1: Sports betting analytics -->
+        <div class="col-lg-6">
+            <div class="card card-dark h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Market Analysis</h5>
+                    <p class="card-text">
+                        Understanding odds, probabilities, and sportsbook pricing.
+                    </p>
+                    <img src="~/img/sportsbetting.png"
+                         alt="Sports betting analytics visualization"
+                         class="img-uniform mt-2" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Image 2: Statistical modeling -->
+        <div class="col-lg-6">
+            <div class="card card-dark h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Model Development</h5>
+                    <p class="card-text">
+                        Creating and refining predictive models using historical data.
+                    </p>
+                    <img src="~/img/model.png"
+                         alt="Statistical model visualization"
+                         class="img-uniform mt-2" />
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Navigation button to tutoring calculator -->
+    <div class="text-center mt-5">
+        <a class="btn btn-accent btn-lg"
+           asp-controller="Home"
+           asp-action="Tutor">
+            Calculate Tutoring Cost
+        </a>
+    </div>
+
+</section>

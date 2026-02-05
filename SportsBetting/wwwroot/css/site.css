@@ -1,0 +1,148 @@
+/* =========================
+   Global / Background
+   ========================= */
+
+.app-bg {
+  background: radial-gradient(circle at top, #111827 0%, #0b0f19 40%, #070a12 100%);
+  color: #e5e7eb;
+}
+
+/* Dark navbar */
+.nav-dark {
+  background-color: rgba(10, 15, 25, 0.85);
+  backdrop-filter: blur(8px);
+}
+
+/* Footer */
+.footer-dark {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: rgba(10, 15, 25, 0.6);
+}
+
+/* =========================
+   Page Sections
+   ========================= */
+
+.hero-card {
+  background: rgba(17, 24, 39, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.hero-title {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  margin-bottom: 12px;
+  color: #f9fafb; /* ensure heading is readable */
+}
+
+.hero-text {
+  color: rgba(229, 231, 235, 0.9);
+  line-height: 1.6;
+}
+
+/* =========================
+   Cards
+   ========================= */
+
+.card-dark {
+  background-color: rgba(3, 7, 18, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.card-dark .card-title {
+  color: #f9fafb;
+  font-weight: 700;
+}
+
+.card-dark .card-text {
+  color: rgba(229, 231, 235, 0.85);
+}
+
+/* =========================
+   Tutor Form Text Fixes
+   ========================= */
+
+/* Labels like "Hours Needed", "Hourly Rate", "Total Cost" */
+.card-dark label {
+  color: #e5e7eb;
+  font-weight: 600;
+}
+
+/* Input text */
+.card-dark input {
+  color: #111827;
+}
+
+/* Placeholder text (e.g. Example: 2) */
+.card-dark input::placeholder {
+  color: #6b7280;
+}
+
+/* Readonly fields (rate + total) */
+.card-dark input[readonly] {
+  color: #111827;
+  background-color: #ffffff;
+}
+
+/* Validation error message */
+#hoursError {
+  color: #f87171;
+  font-size: 0.9rem;
+}
+
+/* =========================
+   Badges + Buttons
+   ========================= */
+
+.badge-soft {
+  font-size: 0.8rem;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background-color: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+  color: rgba(187, 247, 208, 0.95);
+}
+
+/* (You can remove badge-soft from HTML later if you want them gone entirely) */
+
+.btn-accent {
+  background-color: #22c55e;
+  border-color: #22c55e;
+  color: #07120a;
+  font-weight: 700;
+}
+
+.btn-accent:hover {
+  background-color: #16a34a;
+  border-color: #16a34a;
+  color: #07120a;
+}
+
+/* =========================
+   Uniform Image Sizing
+   ========================= */
+
+.img-uniform {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Hide green badge tags (calculator / $40 hour / jQuery) */
+.badge-soft {
+  display: none;
+}

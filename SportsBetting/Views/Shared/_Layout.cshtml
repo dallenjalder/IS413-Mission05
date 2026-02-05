@@ -1,0 +1,112 @@
+﻿@*
+    _Layout.cshtml
+    ----------------
+    This is the shared layout file for the application.
+    It defines the common structure used by all views, including:
+    - Page title
+    - Favicon
+    - Navigation
+    - Footer
+    - Script and style references
+
+    Individual views inject their content using @RenderBody().
+*@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Character encoding -->
+    <meta charset="utf-8" />
+
+    <!-- Responsive layout for mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Browser tab title (set in each view using ViewData["Title"]) -->
+    <title>@ViewData["Title"] - Sports Betting Analytics</title>
+
+    <!-- Favicon displayed in browser tab -->
+    <link rel="icon" type="image/x-icon" href="~/favicon.ico" />
+
+    <!-- Bootstrap CSS for styling and layout -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <!-- Site-specific custom styles -->
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+
+<body>
+    <!-- Top navigation bar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom mb-3">
+            <div class="container">
+
+                <!-- Site title / brand -->
+                <a class="navbar-brand"
+                   asp-controller="Home"
+                   asp-action="Index">
+                    Sports Betting Analytics
+                </a>
+
+                <!-- Mobile navigation toggle button -->
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarContent"
+                        aria-controls="navbarContent"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation links -->
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav ms-auto">
+
+                        <!-- Home page link -->
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="Index">
+                                Home
+                            </a>
+                        </li>
+
+                        <!-- Tutor calculator link -->
+                        <li class="nav-item">
+                            <a class="nav-link"
+                               asp-controller="Home"
+                               asp-action="Tutor">
+                                Tutoring Calculator
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main content area where views are rendered -->
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <!-- Footer displayed on all pages -->
+    <footer class="border-top footer text-muted mt-5">
+        <div class="container text-center">
+            &copy; 2026 – Built by Dallen Alder | IS 413 Mission #5
+        </div>
+    </footer>
+
+    <!-- jQuery library (required for tutor calculator) -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <!-- Bootstrap JavaScript bundle -->
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Allows views to inject page-specific scripts -->
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
